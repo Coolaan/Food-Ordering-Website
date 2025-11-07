@@ -1,0 +1,16 @@
+com\cuteorder\model\MenuItem.class
+com\cuteorder\controller\OrderController.class
+com\cuteorder\model\Restaurant.class
+com\cuteorder\service\MenuItemService.class
+com\cuteorder\model\Order.class
+com\cuteorder\repository\OrderRepository.class
+com\cuteorder\service\RestaurantService.class
+com\cuteorder\model\OrderItem.class
+com\cuteorder\controller\MenuItemController.class
+com\cuteorder\repository\MenuItemRepository.class
+com\cuteorder\CuteOrderApplication.class
+com\cuteorder\controller\RestaurantController.class
+com\cuteorder\service\OrderService.class
+com\cuteorder\config\CorsConfig$1.class
+com\cuteorder\repository\RestaurantRepository.class
+com\cuteorder\config\CorsConfig.class
